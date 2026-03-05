@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Currency Converter</title>
+  </head>
+  <body>
+    <div class="currency d-flex justify-content-around align-items-center">
+      <img src="currency.png" alt="" width="8%" class="rounded-3" />
+      <h1 class="text-warning fs-3">Currency-Converter</h1>
+    </div>
+    <div class="gradient d-flex justify-content-center align-items-center">
+      <div class="amount rounded-2">
+        <div class="pt-3 ps-5 text-secondary fw-bolder">
+          <p class="fs-3">Amount</p>
+          <div class="d-flex justify-content-between">
+            <input  class="num ps-4 bg-transparent border-0 text-white" placeholder="1 By Default" />
+
+            <i
+              class="alter fa-solid fa-arrow-right-arrow-left me-5 text-primary fa-2x"
+            ></i>
+          </div>
+          <div class="me-5 text-primary">
+            <hr class="m-0 opacity-100" />
+          </div>
+        </div>
+        <div
+          class="d-flex flex-column justify-content-center align-items-center gap-4 mt-3"
+        >
+          <div class="select w-100 text-center">
+            <img
+              src="https://flagsapi.com/AE/shiny/32.png"
+              alt=""
+              class="firstImg"
+            />
+            <select
+              name=""
+              id=""
+              class="firstCity p-2 bg-black text-white ps-5 w-75"
+            >
+              <!-- <option value="">AED || United Arab Emirates Dirham</option> -->
+            </select>
+          </div>
+          <div class="select w-100 text-center">
+            <img
+              src="https://flagsapi.com/AE/shiny/32.png"
+              alt=""
+              class="secImg"
+            />
+            <select
+              name=""
+              id=""
+              class="secondCity p-2 bg-black text-white ps-5 w-75"
+            >
+              <!-- <option value="">AED || United Arab Emirates Dirham</option> -->
+            </select>
+          </div>
+          <button class="btn btn-secondary w-75" type="button">Convert</button>
+        </div>
+        <div class="text-center mt-3 text-white">
+          <h1 class="transfer">1 AED = 1 AED</h1>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>
